@@ -1,6 +1,28 @@
 @import 'tailwindcss';
 
 /*
+  Tipografies allotjades aquí mateix (subconjunt llatí), no a Google Fonts:
+  així el navegador no envia la IP de ningú a un tercer per llegir el text,
+  no cal demanar consentiment per això i la pàgina carrega abans.
+  Els fitxers són variables: un sol arxiu cobreix els pesos 400-600.
+*/
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('./fonts/fraunces-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('./fonts/instrument-sans-latin.woff2') format('woff2');
+}
+
+/*
   Design tokens. Warm paper background, deep green ink, terracotta as the
   second accent: professional but close, without the usual template look.
   Every rounded rectangle is a squircle (see the base rule below).

@@ -38,7 +38,7 @@ export const legalPages: LegalPage[] = [
     title: 'Avís legal',
     description:
       'Titular, objecte i condicions d’ús del lloc web de Vora Digital, a Manresa.',
-    updated: '25 de novembre de 2026',
+    updated: '29 de novembre de 2026',
     intro:
       'Aquest avís legal regula l’accés i l’ús del lloc web de Vora Digital. En navegar-hi, acceptes les condicions que s’hi expliquen.',
     sections: [
@@ -98,7 +98,7 @@ export const legalPages: LegalPage[] = [
     title: 'Política de privacitat',
     description:
       'Quines dades recollim quan ens escrius, per a què les fem servir i com les pots esborrar.',
-    updated: '25 de novembre de 2026',
+    updated: '29 de novembre de 2026',
     intro:
       'Aquesta política explica què fem amb les dades que ens dones quan et poses en contacte amb Vora Digital, d’acord amb el Reglament (UE) 2016/679 (RGPD) i la Llei orgànica 3/2018 (LOPDGDD).',
     sections: [
@@ -137,7 +137,7 @@ export const legalPages: LegalPage[] = [
         ],
         list: [
           'GitHub, que allotja aquest lloc web als Estats Units, amb garanties de transferència internacional (clàusules contractuals tipus de la Comissió Europea).',
-          'Google, per al correu electrònic i per a les tipografies que carrega el web.',
+          'Google, per al correu electrònic.',
           'Meta, si tries escriure’m per WhatsApp.',
         ],
       },
@@ -176,7 +176,7 @@ export const legalPages: LegalPage[] = [
     title: 'Política de cookies',
     description:
       'Aquest web no fa servir cookies de seguiment. T’expliquem què passa quan el carregues.',
-    updated: '22 de novembre de 2026',
+    updated: '29 de novembre de 2026',
     intro:
       'Aquesta política explica les cookies i tecnologies similars que poden intervenir quan visites aquest lloc web, d’acord amb l’article 22.2 de la LSSI-CE.',
     sections: [
@@ -193,9 +193,9 @@ export const legalPages: LegalPage[] = [
         ],
       },
       {
-        heading: 'Serveis de tercers que sí que es carreguen',
+        heading: 'Allotjament i serveis tècnics',
         paragraphs: [
-          'El lloc demana les tipografies a Google Fonts (fonts.googleapis.com i fonts.gstatic.com). En fer-ho, el teu navegador envia la teva adreça IP i el tipus de navegador a Google, que respon amb els fitxers de lletra. Aquest servei no instal·la cookies de seguiment en aquest lloc, però sí que rep la teva IP.',
+          'Les tipografies es carreguen des d’aquest mateix lloc web i no des dels servidors de Google: en cap moment el teu navegador no ha d’enviar la teva IP a un tercer per llegir el text.',
           'El lloc està allotjat a GitHub Pages, que registra logs tècnics d’accés (adreça IP, data, pàgina demanada) per motius de seguretat i funcionament.',
         ],
       },
