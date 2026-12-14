@@ -38,6 +38,7 @@ const mostra = {
 export const nav = {
   links: [
     { label: 'Sectors', href: '#sectors' },
+    { label: 'Exemples', href: '#exemples' },
     { label: 'Què inclou', href: '#inclou' },
     { label: 'Procés', href: '#proces' },
     { label: 'Preus', href: '#preus' },
@@ -115,6 +116,28 @@ export const sectors = {
   ],
   examplesLabel: 'Veure un exemple',
   examplesNote: 'Els exemples són negocis inventats, fets amb les mateixes plantilles que faig servir per als clients.',
+}
+
+// Galeria d'exemples fets amb l'app Vora. Tots són negocis inventats: mai hi
+// posis demos de negocis reals. Captures de mòbil a public/images/demo-*.jpg.
+const demo = (slug: string) => `https://vora-webs.vercel.app/s/${slug}`
+export const examples = {
+  eyebrow: 'Exemples',
+  title: 'Obre’ls al mòbil i toca-ho tot',
+  description:
+    'Set webs d’exemple, una per sector. Són negocis inventats, però funcionen com una web de veritat: botons de trucar i WhatsApp, horaris, formulari i tot.',
+  openLabel: 'Obrir l’exemple',
+  items: [
+    { name: 'Construccions Serrat', sector: 'Constructora', town: 'Sant Fruitós de Bages', image: asset('/images/demo-construccio.jpg'), href: demo('construccions-serrat') },
+    { name: 'Rasa Arquitectura', sector: 'Estudi d’arquitectura', town: 'Manresa', image: asset('/images/demo-arquitectura.jpg'), href: demo('rasa-arquitectura') },
+    { name: 'Kinetik Enginyeria', sector: 'Enginyeria', town: 'Sant Joan de Vilatorrada', image: asset('/images/demo-enginyeria.jpg'), href: demo('kinetik-enginyeria') },
+    { name: 'La Brasa del Pont', sector: 'Restaurant', town: 'Manresa', image: asset('/images/demo-restauracio.jpg'), href: demo('brasa-del-pont') },
+    { name: 'Fisioteràpia Cardener', sector: 'Fisioteràpia', town: 'Manresa', image: asset('/images/demo-salut.jpg'), href: demo('fisio-cardener') },
+    { name: 'Estudi Alba', sector: 'Perruqueria', town: 'Manresa', image: asset('/images/demo-bellesa.jpg'), href: demo('estudi-alba') },
+    { name: 'Mas de la Boira', sector: 'Casa rural', town: 'Bages', image: asset('/images/demo-allotjament.jpg'), href: demo('mas-de-la-boira') },
+  ],
+  note: 'Vols veure com quedaria la del teu negoci? Te’n preparo una mostra, gratis.',
+  cta: mostra,
 }
 
 export const includes = {
@@ -274,6 +297,7 @@ export const footer = {
       title: 'La pàgina',
       links: [
         { label: 'Sectors', href: asset('#sectors') },
+        { label: 'Exemples', href: asset('#exemples') },
         { label: 'Què inclou', href: asset('#inclou') },
         { label: 'Procés', href: asset('#proces') },
         { label: 'Preus', href: asset('#preus') },
